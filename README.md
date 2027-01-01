@@ -2,7 +2,7 @@
 
 A demo website made as a proposal. It is not the official site of Barbershop 23 by Asatur.
 
-To open the live version: **Code → Download ZIP**, unpack it, then double-click `index.html`.
+See the site: https://tigranisoyan.github.io/barbershop-23-proposal/
 
 | Computer | Phone |
 |---|---|
